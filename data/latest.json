@@ -1,21 +1,59 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T23:30:42+00:00",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T05:25:02+00:00",
   "races": [
     {
-      "time": "12:00",
-      "meeting": "Ayr",
-      "name": "2027 Ayr Racecourse Memberships Now Available Novices' Handicap Chase",
+      "time": "13:20",
+      "meeting": "Clonmel",
+      "name": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
       "picks": [
         {
-          "horse": "Stay Hopeful",
-          "stars": 4,
+          "horse": "Saint Tropez",
+          "stars": 5,
           "odds": "5/2",
-          "score1": 106.18,
-          "score2": 49.18,
+          "score1": 212.94,
+          "score2": 83.0,
           "pos": 0,
-          "res": "NR",
-          "stake": 0.0,
+          "res": null,
+          "stake": 0.19,
+          "ret": null,
+          "bank_after": 19.29
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Kempton",
+      "name": "Try Unibet's New Smartview Racecards Handicap",
+      "picks": [
+        {
+          "horse": "Split Elevens",
+          "stars": 5,
+          "odds": "2/1",
+          "score1": 362.71,
+          "score2": 174.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.19,
+          "ret": null,
+          "bank_after": 19.29
+        }
+      ]
+    },
+    {
+      "time": "18:45",
+      "meeting": "Wolverhampton",
+      "name": "AWC Finals Day At Newcastle 26th March Handicap (Div 2)",
+      "picks": [
+        {
+          "horse": "Bomb Squad",
+          "stars": 3,
+          "odds": "25/1",
+          "score1": 247.0,
+          "score2": 122.51,
+          "pos": 0,
+          "res": null,
+          "stake": 0.19,
           "ret": null,
           "bank_after": 19.29
         }
@@ -23,13 +61,13 @@
     }
   ],
   "score": {
-    "picks": 1,
+    "picks": 3,
     "settled": 0,
     "won": 0,
     "placed": 0,
     "lost": 0,
-    "nr": 1,
-    "pending": 0
+    "nr": 0,
+    "pending": 3
   },
   "staked": 0,
   "returned": 0,
