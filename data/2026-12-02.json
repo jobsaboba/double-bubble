@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T05:25:02+00:00",
+  "generated": "2026-12-02T13:01:08+00:00",
   "races": [
     {
       "time": "13:35",
@@ -14,8 +14,8 @@
           "score1": 158.53,
           "score2": 54.95,
           "pos": 0,
-          "res": null,
-          "stake": 0.2,
+          "res": "NR",
+          "stake": 0.0,
           "ret": null,
           "bank_after": 19.97
         }
@@ -66,8 +66,8 @@
     "won": 0,
     "placed": 0,
     "lost": 0,
-    "nr": 0,
-    "pending": 3
+    "nr": 1,
+    "pending": 2
   },
   "staked": 0,
   "returned": 0,
