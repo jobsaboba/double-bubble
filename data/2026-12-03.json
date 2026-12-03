@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-03T05:25:02+00:00",
+  "races": [
+    {
+      "time": "17:15",
+      "meeting": "Chelmsford City",
+      "name": "All-Weather Championship Is Back EBF 'Confined' Fillies' Restricted Novice Stakes (GBB Race)",
+      "picks": [
+        {
+          "horse": "Celestial Fire",
+          "stars": 4,
+          "odds": "13/8",
+          "score1": 92.7,
+          "score2": 38.75,
+          "pos": 0,
+          "res": null,
+          "stake": 0.2,
+          "ret": null,
+          "bank_after": 19.57
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Southwell",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race)",
+      "picks": [
+        {
+          "horse": "Balmain",
+          "stars": 5,
+          "odds": "7/4",
+          "score1": 98.79,
+          "score2": 49.12,
+          "pos": 0,
+          "res": null,
+          "stake": 0.2,
+          "ret": null,
+          "bank_after": 19.57
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 2,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 2
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 19.57,
+    "end": 19.57,
+    "next_stake": 0.2,
+    "season_start": 10.0,
+    "season_end": 19.57
+  }
+}
