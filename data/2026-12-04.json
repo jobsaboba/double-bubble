@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "generated": "2026-12-04T05:25:02+00:00",
+  "races": [
+    {
+      "time": "14:03",
+      "meeting": "Uttoxeter",
+      "name": "Pektron Mares' Handicap Hurdle",
+      "picks": [
+        {
+          "horse": "Dancing Dame",
+          "stars": 3,
+          "odds": "5/1",
+          "score1": 175.87,
+          "score2": 81,
+          "pos": 0,
+          "res": null,
+          "stake": 0.19,
+          "ret": null,
+          "bank_after": 19.18
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 1,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 1
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 19.18,
+    "end": 19.18,
+    "next_stake": 0.19,
+    "season_start": 10.0,
+    "season_end": 19.18
+  }
+}
