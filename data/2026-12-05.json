@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05T05:25:02+00:00",
+  "races": [
+    {
+      "time": "12:12",
+      "meeting": "Navan",
+      "name": "Mervyn Gray Construction Maiden Hurdle (Div 2)",
+      "picks": [
+        {
+          "horse": "Mustang De Mee",
+          "stars": 4,
+          "odds": "10/11",
+          "score1": 126.09,
+          "score2": 55.54,
+          "pos": 0,
+          "res": null,
+          "stake": 0.19,
+          "ret": null,
+          "bank_after": 18.99
+        }
+      ]
+    },
+    {
+      "time": "15:38",
+      "meeting": "Navan",
+      "name": "Tote Always SP Or Better Flat Race",
+      "picks": [
+        {
+          "horse": "Green Venture",
+          "stars": 4,
+          "odds": "1/1",
+          "score1": 191.07,
+          "score2": 69.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.19,
+          "ret": null,
+          "bank_after": 18.99
+        }
+      ]
+    },
+    {
+      "time": "16:20",
+      "meeting": "Newcastle",
+      "name": "All-Weather Championship Is Back Nursery",
+      "picks": [
+        {
+          "horse": "Eagle Storm",
+          "stars": 5,
+          "odds": "7/2",
+          "score1": 111.33,
+          "score2": 35.28,
+          "pos": 0,
+          "res": null,
+          "stake": 0.19,
+          "ret": null,
+          "bank_after": 18.99
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 3,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 3
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 18.99,
+    "end": 18.99,
+    "next_stake": 0.19,
+    "season_start": 10.0,
+    "season_end": 18.99
+  }
+}
