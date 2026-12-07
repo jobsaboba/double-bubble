@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T05:25:02+00:00",
+  "generated": "2026-12-07T13:01:08+00:00",
   "races": [
     {
       "time": "12:25",
@@ -13,11 +13,11 @@
           "odds": "8/11",
           "score1": 198.74,
           "score2": 87.75,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.2,
-          "ret": null,
-          "bank_after": 19.62
+          "ret": 0.35,
+          "bank_after": 19.77
         }
       ]
     },
@@ -32,11 +32,11 @@
           "odds": "10/11",
           "score1": 100.46,
           "score2": 48.29,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.2,
-          "ret": null,
-          "bank_after": 19.62
+          "ret": 0.38,
+          "bank_after": 19.95
         }
       ]
     },
@@ -52,10 +52,10 @@
           "score1": 203.74,
           "score2": 74.46,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.2,
-          "ret": null,
-          "bank_after": 19.62
+          "ret": 0.0,
+          "bank_after": 19.75
         }
       ]
     },
@@ -74,7 +74,7 @@
           "res": null,
           "stake": 0.2,
           "ret": null,
-          "bank_after": 19.62
+          "bank_after": 19.75
         }
       ]
     },
@@ -90,30 +90,30 @@
           "score1": 155.74,
           "score2": 55.4,
           "pos": 0,
-          "res": null,
-          "stake": 0.2,
+          "res": "NR",
+          "stake": 0.0,
           "ret": null,
-          "bank_after": 19.62
+          "bank_after": 19.75
         }
       ]
     }
   ],
   "score": {
     "picks": 5,
-    "settled": 0,
-    "won": 0,
+    "settled": 3,
+    "won": 2,
     "placed": 0,
-    "lost": 0,
-    "nr": 0,
-    "pending": 5
+    "lost": 1,
+    "nr": 1,
+    "pending": 1
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.6,
+  "returned": 0.73,
   "bank": {
     "start": 19.62,
-    "end": 19.62,
+    "end": 19.75,
     "next_stake": 0.2,
     "season_start": 10.0,
-    "season_end": 19.62
+    "season_end": 19.75
   }
 }
