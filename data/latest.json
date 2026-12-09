@@ -1,97 +1,116 @@
 {
-  "date": "2026-12-07",
-  "generated": "2026-12-08T23:31:07+00:00",
+  "date": "2026-12-09",
+  "generated": "2026-12-09T05:25:02+00:00",
   "races": [
     {
-      "time": "12:25",
-      "meeting": "Ffos Las",
-      "name": "Diplomat Hotel Llanelli Novices' Hurdle (GBB Race) (Div 1)",
-      "picks": [
-        {
-          "horse": "Kaiser Ball",
-          "stars": 5,
-          "odds": "8/11",
-          "score1": 198.74,
-          "score2": 87.75,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.2,
-          "ret": 0.35,
-          "bank_after": 19.77
-        }
-      ]
-    },
-    {
-      "time": "12:37",
+      "time": "14:54",
       "meeting": "Lingfield",
-      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 2)",
+      "name": "Make The Move To Midnite Handicap",
       "picks": [
         {
-          "horse": "Jahami",
+          "horse": "Intervention",
           "stars": 5,
-          "odds": "10/11",
-          "score1": 100.46,
-          "score2": 48.29,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.2,
-          "ret": 0.38,
-          "bank_after": 19.95
-        }
-      ]
-    },
-    {
-      "time": "12:55",
-      "meeting": "Ffos Las",
-      "name": "Diplomat Hotel Llanelli Novices' Hurdle (GBB Race) (Div 2)",
-      "picks": [
-        {
-          "horse": "Presley",
-          "stars": 5,
-          "odds": "11/10",
-          "score1": 203.74,
-          "score2": 74.46,
+          "odds": "3/1",
+          "score1": 388.69,
+          "score2": 165.0,
           "pos": 0,
-          "res": "LOSE",
+          "res": null,
           "stake": 0.2,
-          "ret": 0.0,
-          "bank_after": 19.75
-        }
-      ]
-    },
-    {
-      "time": "13:25",
-      "meeting": "Ffos Las",
-      "name": "Turf Services EBF 'National Hunt' Maiden Hurdle (GBB Race)",
-      "picks": [
-        {
-          "horse": "Ink Black Heart",
-          "stars": 4,
-          "odds": "7/1",
-          "score1": 169.74,
-          "score2": 78.81,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 0.2,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 19.55
         }
       ]
     },
     {
-      "time": "14:25",
-      "meeting": "Ffos Las",
-      "name": "3As Leisure Novices' Limited Handicap Hurdle",
+      "time": "15:35",
+      "meeting": "Dundalk",
+      "name": "Happy Christmas From All At Dundalk Stadium Handicap (0-60) (Div 1)",
       "picks": [
         {
-          "horse": "Gili Island",
+          "horse": "Doctor Grace",
           "stars": 3,
           "odds": "8/1",
-          "score1": 155.74,
-          "score2": 55.4,
+          "score1": 147.67,
+          "score2": 56.29,
           "pos": 0,
-          "res": "NR",
-          "stake": 0.0,
+          "res": null,
+          "stake": 0.2,
+          "ret": null,
+          "bank_after": 19.55
+        }
+      ]
+    },
+    {
+      "time": "16:45",
+      "meeting": "Dundalk",
+      "name": "Dundalk Stadium Gift Vouchers Available Online Fillies Maiden",
+      "picks": [
+        {
+          "horse": "Kariata",
+          "stars": 2,
+          "odds": "14/1",
+          "score1": 100.0,
+          "score2": 38,
+          "pos": 0,
+          "res": null,
+          "stake": 0.2,
+          "ret": null,
+          "bank_after": 19.55
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Kempton",
+      "name": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race)",
+      "picks": [
+        {
+          "horse": "Future Role",
+          "stars": 3,
+          "odds": "11/4",
+          "score1": 204.58,
+          "score2": 93.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.2,
+          "ret": null,
+          "bank_after": 19.55
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Dundalk",
+      "name": "Irishinjuredjockeys.com Nursery Handicap",
+      "picks": [
+        {
+          "horse": "Professor Finnegan",
+          "stars": 3,
+          "odds": "3/1",
+          "score1": 153.0,
+          "score2": 37.15,
+          "pos": 0,
+          "res": null,
+          "stake": 0.2,
+          "ret": null,
+          "bank_after": 19.55
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Kempton",
+      "name": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+      "picks": [
+        {
+          "horse": "Natural Storm",
+          "stars": 5,
+          "odds": "11/10",
+          "score1": 204.58,
+          "score2": 78.65,
+          "pos": 0,
+          "res": null,
+          "stake": 0.2,
           "ret": null,
           "bank_after": 19.55
         }
@@ -99,18 +118,18 @@
     }
   ],
   "score": {
-    "picks": 5,
-    "settled": 4,
-    "won": 2,
+    "picks": 6,
+    "settled": 0,
+    "won": 0,
     "placed": 0,
-    "lost": 2,
-    "nr": 1,
-    "pending": 0
+    "lost": 0,
+    "nr": 0,
+    "pending": 6
   },
-  "staked": 0.8,
-  "returned": 0.73,
+  "staked": 0,
+  "returned": 0,
   "bank": {
-    "start": 19.62,
+    "start": 19.55,
     "end": 19.55,
     "next_stake": 0.2,
     "season_start": 10.0,
