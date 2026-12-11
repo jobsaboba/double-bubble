@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T23:31:44+00:00",
+  "date": "2026-12-11",
+  "generated": "2026-12-11T05:25:02+00:00",
   "races": [
     {
-      "time": "15:15",
-      "meeting": "Newcastle",
-      "name": "Free Bets On attheraces.com Open NH Flat Race (GBB Race)",
+      "time": "11:50",
+      "meeting": "Bangor-on-Dee",
+      "name": "Alfa Aggregates Products Golden Spurs Novices' Hurdle (GBB Race) (Div 1)",
       "picks": [
         {
-          "horse": "Timberwacker",
+          "horse": "Turbocharged",
           "stars": 4,
-          "odds": "3/1",
-          "score1": 81.11,
-          "score2": 31.65,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 0.19,
-          "ret": 0.0,
-          "bank_after": 18.61
+          "odds": "4/5",
+          "score1": 102.0,
+          "score2": 50.31,
+          "pos": 0,
+          "res": null,
+          "stake": 0.18,
+          "ret": null,
+          "bank_after": 18.42
         }
       ]
     },
     {
-      "time": "18:30",
-      "meeting": "Chelmsford City",
-      "name": "ARC 1M Bonus Restricted Novice Stakes (GBB/GBBPlus Race)",
+      "time": "17:00",
+      "meeting": "Southwell",
+      "name": "Midnite A Next Generation Betting App Handicap",
       "picks": [
         {
-          "horse": "Queens Bandit",
-          "stars": 5,
-          "odds": "11/8",
-          "score1": 78.63,
-          "score2": 37.0,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.19,
-          "ret": 0.0,
+          "horse": "Starsong",
+          "stars": 4,
+          "odds": "3/1",
+          "score1": 208.0,
+          "score2": 101.75,
+          "pos": 0,
+          "res": null,
+          "stake": 0.18,
+          "ret": null,
           "bank_after": 18.42
         }
       ]
@@ -43,17 +43,17 @@
   ],
   "score": {
     "picks": 2,
-    "settled": 2,
+    "settled": 0,
     "won": 0,
-    "placed": 1,
-    "lost": 1,
+    "placed": 0,
+    "lost": 0,
     "nr": 0,
-    "pending": 0
+    "pending": 2
   },
-  "staked": 0.38,
-  "returned": 0.0,
+  "staked": 0,
+  "returned": 0,
   "bank": {
-    "start": 18.8,
+    "start": 18.42,
     "end": 18.42,
     "next_stake": 0.18,
     "season_start": 10.0,
