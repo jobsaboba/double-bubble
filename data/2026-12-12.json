@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T05:25:01+00:00",
+  "generated": "2026-12-12T13:01:12+00:00",
   "races": [
     {
       "time": "12:30",
@@ -13,11 +13,11 @@
           "odds": "15/8",
           "score1": 187.0,
           "score2": 52.88,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.18,
-          "ret": null,
-          "bank_after": 18.06
+          "ret": 0.0,
+          "bank_after": 17.88
         }
       ]
     },
@@ -33,10 +33,10 @@
           "score1": 169.46,
           "score2": 50.0,
           "pos": 0,
-          "res": null,
-          "stake": 0.18,
+          "res": "NR",
+          "stake": 0.0,
           "ret": null,
-          "bank_after": 18.06
+          "bank_after": 17.88
         }
       ]
     },
@@ -52,30 +52,30 @@
           "score1": 265.38,
           "score2": 114.43,
           "pos": 0,
-          "res": null,
-          "stake": 0.18,
+          "res": "NR",
+          "stake": 0.0,
           "ret": null,
-          "bank_after": 18.06
+          "bank_after": 17.88
         }
       ]
     }
   ],
   "score": {
     "picks": 3,
-    "settled": 0,
+    "settled": 1,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "lost": 0,
-    "nr": 0,
-    "pending": 3
+    "nr": 2,
+    "pending": 0
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.18,
+  "returned": 0.0,
   "bank": {
     "start": 18.06,
-    "end": 18.06,
+    "end": 17.88,
     "next_stake": 0.18,
     "season_start": 10.0,
-    "season_end": 18.06
+    "season_end": 17.88
   }
 }
