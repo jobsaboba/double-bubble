@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T15:01:27+00:00",
+  "generated": "2026-12-26T15:31:48+00:00",
   "races": [
     {
       "time": "11:52",
@@ -90,10 +90,10 @@
           "score1": 99.0,
           "score2": 35.15,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.16,
-          "ret": null,
-          "bank_after": 15.98
+          "ret": 0.0,
+          "bank_after": 15.82
         }
       ]
     },
@@ -112,7 +112,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 15.98
+          "bank_after": 15.82
         }
       ]
     },
@@ -131,7 +131,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 15.98
+          "bank_after": 15.82
         }
       ]
     },
@@ -150,27 +150,27 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 15.98
+          "bank_after": 15.82
         }
       ]
     }
   ],
   "score": {
     "picks": 8,
-    "settled": 4,
+    "settled": 5,
     "won": 2,
     "placed": 1,
-    "lost": 1,
+    "lost": 2,
     "nr": 0,
-    "pending": 4
+    "pending": 3
   },
-  "staked": 0.64,
+  "staked": 0.8,
   "returned": 0.64,
   "bank": {
     "start": 15.98,
-    "end": 15.98,
+    "end": 15.82,
     "next_stake": 0.16,
     "season_start": 10.0,
-    "season_end": 15.98
+    "season_end": 15.82
   }
 }
