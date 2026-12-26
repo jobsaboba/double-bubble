@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T05:25:02+00:00",
+  "races": [
+    {
+      "time": "11:52",
+      "meeting": "Wetherby",
+      "name": "Boyle Sports We're Open In Wetherby Mares' Maiden Hurdle (GBB Race)",
+      "picks": [
+        {
+          "horse": "Another Classic",
+          "stars": 4,
+          "odds": "6/5",
+          "score1": 243.36,
+          "score2": 83.67,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "12:20",
+      "meeting": "Lingfield",
+      "name": "All-Weather Championship EBF Fillies' Novice Stakes (GBB Race) (Div 2)",
+      "picks": [
+        {
+          "horse": "Time Gap",
+          "stars": 4,
+          "odds": "7/4",
+          "score1": 64.91,
+          "score2": 31.83,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "12:25",
+      "meeting": "Limerick",
+      "name": "Aqua Process Solutions Ltd 3-Y-O Maiden Hurdle",
+      "picks": [
+        {
+          "horse": "Nirvana Star",
+          "stars": 5,
+          "odds": "5/4",
+          "score1": 97.5,
+          "score2": 34.35,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "12:58",
+      "meeting": "Limerick",
+      "name": "Signsplus Maiden Hurdle",
+      "picks": [
+        {
+          "horse": "M'as Tu Vu Lord",
+          "stars": 5,
+          "odds": "4/5",
+          "score1": 94.64,
+          "score2": 44.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "15:25",
+      "meeting": "Aintree",
+      "name": "William Hill Keep Your Raceday Positive Open NH Flat Race (GBB Race)",
+      "picks": [
+        {
+          "horse": "Miretix Du Moulin",
+          "stars": 4,
+          "odds": "11/4",
+          "score1": 99.0,
+          "score2": 35.15,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "15:32",
+      "meeting": "Leopardstown",
+      "name": "Sandyford House Flat Race",
+      "picks": [
+        {
+          "horse": "Cleverfox",
+          "stars": 5,
+          "odds": "6/4",
+          "score1": 98.83,
+          "score2": 35.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "15:52",
+      "meeting": "Limerick",
+      "name": "Voyage Property Mares Flat Race",
+      "picks": [
+        {
+          "horse": "Easygoingone",
+          "stars": 4,
+          "odds": "10/11",
+          "score1": 105.5,
+          "score2": 25.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "picks": [
+        {
+          "horse": "Port Noir",
+          "stars": 2,
+          "odds": "33/1",
+          "score1": 302.09,
+          "score2": 121.83,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.98
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 8,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 8
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 15.98,
+    "end": 15.98,
+    "next_stake": 0.16,
+    "season_start": 10.0,
+    "season_end": 15.98
+  }
+}
