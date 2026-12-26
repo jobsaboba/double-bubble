@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T17:31:33+00:00",
+  "generated": "2026-12-26T18:01:40+00:00",
   "races": [
     {
       "time": "11:52",
@@ -146,31 +146,31 @@
           "odds": "33/1",
           "score1": 302.09,
           "score2": 121.83,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.16,
-          "ret": null,
-          "bank_after": 15.9
+          "ret": 0.0,
+          "bank_after": 15.74
         }
       ]
     }
   ],
   "score": {
     "picks": 8,
-    "settled": 7,
+    "settled": 8,
     "won": 3,
     "placed": 1,
-    "lost": 3,
+    "lost": 4,
     "nr": 0,
-    "pending": 1
+    "pending": 0
   },
-  "staked": 1.12,
+  "staked": 1.28,
   "returned": 1.04,
   "bank": {
     "start": 15.98,
-    "end": 15.9,
+    "end": 15.74,
     "next_stake": 0.16,
     "season_start": 10.0,
-    "season_end": 15.9
+    "season_end": 15.74
   }
 }
