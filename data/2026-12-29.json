@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T05:25:01+00:00",
+  "races": [
+    {
+      "time": "11:40",
+      "meeting": "Limerick",
+      "name": "Ballyduane Stud Maiden Hunters Chase",
+      "picks": [
+        {
+          "horse": "Hunt Away",
+          "stars": 5,
+          "odds": "5/2",
+          "score1": 43,
+          "score2": 20.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.64
+        }
+      ]
+    },
+    {
+      "time": "12:00",
+      "meeting": "Leopardstown",
+      "name": "Irish Stallion Farms EBF Academy Hurdle",
+      "picks": [
+        {
+          "horse": "Quatre Saison",
+          "stars": 4,
+          "odds": "7/2",
+          "score1": 76.33,
+          "score2": 28.06,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.64
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "picks": [
+        {
+          "horse": "Cosmos Raj",
+          "stars": 3,
+          "odds": "12/1",
+          "score1": 259.0,
+          "score2": 129.2,
+          "pos": 0,
+          "res": null,
+          "stake": 0.16,
+          "ret": null,
+          "bank_after": 15.64
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 3,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 3
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 15.64,
+    "end": 15.64,
+    "next_stake": 0.16,
+    "season_start": 10.0,
+    "season_end": 15.64
+  }
+}
