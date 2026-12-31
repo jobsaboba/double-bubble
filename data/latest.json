@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated": "2026-12-31T05:25:01+00:00",
+  "generated": "2026-12-31T13:00:53+00:00",
   "races": [
     {
       "time": "11:40",
@@ -13,11 +13,11 @@
           "odds": "9/4",
           "score1": 125.82,
           "score2": 46.29,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 15.18
+          "ret": 0.49,
+          "bank_after": 15.52
         }
       ]
     },
@@ -32,11 +32,11 @@
           "odds": "7/2",
           "score1": 187.63,
           "score2": 88.11,
-          "pos": 0,
-          "res": null,
-          "stake": 0.15,
-          "ret": null,
-          "bank_after": 15.18
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.16,
+          "ret": 0.0,
+          "bank_after": 15.36
         }
       ]
     },
@@ -52,10 +52,10 @@
           "score1": 114.56,
           "score2": 30.41,
           "pos": 0,
-          "res": null,
-          "stake": 0.15,
+          "res": "NR",
+          "stake": 0.0,
           "ret": null,
-          "bank_after": 15.18
+          "bank_after": 15.36
         }
       ]
     },
@@ -71,30 +71,30 @@
           "score1": 133.63,
           "score2": 43.29,
           "pos": 0,
-          "res": null,
-          "stake": 0.15,
+          "res": "NR",
+          "stake": 0.0,
           "ret": null,
-          "bank_after": 15.18
+          "bank_after": 15.36
         }
       ]
     }
   ],
   "score": {
     "picks": 4,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
+    "settled": 2,
+    "won": 1,
+    "placed": 1,
     "lost": 0,
-    "nr": 0,
-    "pending": 4
+    "nr": 2,
+    "pending": 0
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.31,
+  "returned": 0.49,
   "bank": {
     "start": 15.18,
-    "end": 15.18,
+    "end": 15.36,
     "next_stake": 0.15,
     "season_start": 10.0,
-    "season_end": 15.18
+    "season_end": 15.36
   }
 }
