@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T15:01:19+00:00",
+  "generated": "2027-01-01T15:31:24+00:00",
   "races": [
     {
       "time": "12:20",
@@ -89,11 +89,11 @@
           "odds": "12/1",
           "score1": 98.51,
           "score2": 45.5,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 15.35
+          "ret": 0.0,
+          "bank_after": 15.2
         }
       ]
     },
@@ -112,27 +112,27 @@
           "res": "NR",
           "stake": 0.0,
           "ret": null,
-          "bank_after": 15.35
+          "bank_after": 15.2
         }
       ]
     }
   ],
   "score": {
     "picks": 6,
-    "settled": 3,
+    "settled": 4,
     "won": 1,
     "placed": 0,
-    "lost": 2,
+    "lost": 3,
     "nr": 2,
-    "pending": 1
+    "pending": 0
   },
-  "staked": 0.45,
+  "staked": 0.6,
   "returned": 0.45,
   "bank": {
     "start": 15.35,
-    "end": 15.35,
+    "end": 15.2,
     "next_stake": 0.15,
     "season_start": 10.0,
-    "season_end": 15.35
+    "season_end": 15.2
   }
 }
