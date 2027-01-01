@@ -1,97 +1,135 @@
 {
-  "date": "2026-12-31",
-  "generated": "2026-12-31T23:31:40+00:00",
+  "date": "2027-01-01",
+  "generated": "2027-01-01T05:25:02+00:00",
   "races": [
     {
-      "time": "11:40",
-      "meeting": "Lingfield",
-      "name": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
+      "time": "12:20",
+      "meeting": "Exeter",
+      "name": "Bet Direct At Oddschecker Mares' Maiden Hurdle (GBB Race)",
       "picks": [
         {
-          "horse": "Tribe",
+          "horse": "La Dame Ecarlate",
+          "stars": 3,
+          "odds": "8/1",
+          "score1": 134.05,
+          "score2": 58.14,
+          "pos": 0,
+          "res": null,
+          "stake": 0.15,
+          "ret": null,
+          "bank_after": 15.35
+        }
+      ]
+    },
+    {
+      "time": "13:10",
+      "meeting": "Tramore",
+      "name": "Ryans Cleaning Services Maiden Hurdle",
+      "picks": [
+        {
+          "horse": "Manuscrit",
           "stars": 4,
-          "odds": "9/4",
-          "score1": 125.82,
-          "score2": 46.29,
-          "pos": 1,
-          "res": "WIN",
+          "odds": "2/1",
+          "score1": 166.58,
+          "score2": 45.18,
+          "pos": 0,
+          "res": null,
           "stake": 0.15,
-          "ret": 0.49,
-          "bank_after": 15.52
+          "ret": null,
+          "bank_after": 15.35
         }
       ]
     },
     {
-      "time": "12:21",
-      "meeting": "Punchestown",
-      "name": "Tote's Cheers To 2027 Beginners Chase",
+      "time": "13:38",
+      "meeting": "Windsor",
+      "name": "Hollywoodbets First Past The Post Novices' Limited Handicap Hurdle",
       "picks": [
         {
-          "horse": "Largy Hill",
+          "horse": "Talap",
+          "stars": 3,
+          "odds": "7/1",
+          "score1": 184.3,
+          "score2": 92,
+          "pos": 0,
+          "res": null,
+          "stake": 0.15,
+          "ret": null,
+          "bank_after": 15.35
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Catterick",
+      "name": "Download The Raceday Ready App Handicap Hurdle",
+      "picks": [
+        {
+          "horse": "Bollin Neil",
+          "stars": 2,
+          "odds": "12/1",
+          "score1": 245.0,
+          "score2": 106.12,
+          "pos": 0,
+          "res": null,
+          "stake": 0.15,
+          "ret": null,
+          "bank_after": 15.35
+        }
+      ]
+    },
+    {
+      "time": "15:15",
+      "meeting": "Exeter",
+      "name": "Oddschecker Open Maiden NH Flat Race",
+      "picks": [
+        {
+          "horse": "Too Many Acres",
           "stars": 4,
-          "odds": "7/2",
-          "score1": 187.63,
-          "score2": 88.11,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.16,
-          "ret": 0.0,
-          "bank_after": 15.36
+          "odds": "12/1",
+          "score1": 98.51,
+          "score2": 45.5,
+          "pos": 0,
+          "res": null,
+          "stake": 0.15,
+          "ret": null,
+          "bank_after": 15.35
         }
       ]
     },
     {
-      "time": "15:25",
-      "meeting": "Uttoxeter",
-      "name": "QuinnBet Mares' Open Maiden NH Flat Race (GBB Race)",
+      "time": "15:23",
+      "meeting": "Windsor",
+      "name": "Hollywoodbets Mega Treble Handicap Chase",
       "picks": [
         {
-          "horse": "Mifa D'airy",
-          "stars": 5,
-          "odds": "10/11",
-          "score1": 114.56,
-          "score2": 30.41,
-          "pos": 1,
-          "res": "WIN",
+          "horse": "Felton Bellevue",
+          "stars": 2,
+          "odds": "16/1",
+          "score1": 120.0,
+          "score2": 54.76,
+          "pos": 0,
+          "res": null,
           "stake": 0.15,
-          "ret": 0.29,
-          "bank_after": 15.5
-        }
-      ]
-    },
-    {
-      "time": "15:46",
-      "meeting": "Punchestown",
-      "name": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
-      "picks": [
-        {
-          "horse": "Wordsmith",
-          "stars": 5,
-          "odds": "15/8",
-          "score1": 133.63,
-          "score2": 43.29,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.15,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 15.35
         }
       ]
     }
   ],
   "score": {
-    "picks": 4,
-    "settled": 4,
-    "won": 2,
-    "placed": 2,
+    "picks": 6,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
     "lost": 0,
     "nr": 0,
-    "pending": 0
+    "pending": 6
   },
-  "staked": 0.61,
-  "returned": 0.78,
+  "staked": 0,
+  "returned": 0,
   "bank": {
-    "start": 15.18,
+    "start": 15.35,
     "end": 15.35,
     "next_stake": 0.15,
     "season_start": 10.0,
